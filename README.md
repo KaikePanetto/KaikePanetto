@@ -1,6 +1,6 @@
 # Kaike Corrêa Panetto
 
-**Desenvolvedor de Software · Estudante de Ciência da Computação (UVV)**
+**Desenvolvedor de Software · Estudante de Ciência da Computação (UVV)**<br>
 Vitória, Espírito Santo, Brasil
 
 Desenvolvo aplicações web de ponta a ponta, da modelagem de dados à interface, com foco em sistemas que resolvem problemas reais de negócio. Atualmente mantenho em produção o sistema de gestão de estoque, anúncios e relatórios de uma revenda de veículos.
