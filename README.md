@@ -38,7 +38,9 @@ Projetei e desenvolvi o **CARRU Anúncios**, sistema interno usado diariamente p
 - **Geração de anúncios** para WhatsApp e Instagram no padrão da empresa, a partir de exemplos reais configuráveis.
 - **Módulo de vendas e relatórios**: registro automático de movimentações, cálculo de faturamento, lucro e giro de estoque, relatórios em PDF e Excel e planilha conectada em tempo real ao Excel e ao Google Planilhas.
 - **Arquitetura**: SPA em JavaScript puro, sem etapa de build, com Supabase (PostgreSQL com RLS, autenticação, armazenamento e sincronização em tempo real) e funções serverless na Cloudflare.
-- **Qualidade**: regras de negócio isoladas em módulo puro com testes automatizados, documentação técnica e de usuário, e publicação contínua a partir do GitHub.
+- **Qualidade**: regras de negócio isoladas em módulo puro com testes automatizados (GitHub Actions a cada envio), documentação técnica e de usuário, e publicação contínua a partir do GitHub.
+
+**[Experimente a demonstração](https://kaikepanetto.github.io/carru-anuncios-demo/)** (dados fictícios) · [código da demonstração](https://github.com/KaikePanetto/carru-anuncios-demo)
 
 Também desenvolvi o site institucional da empresa, [carru.com.br](https://carru.com.br).
 
@@ -46,6 +48,7 @@ Também desenvolvi o site institucional da empresa, [carru.com.br](https://carru
 
 | Projeto | Descrição | Tecnologias |
 |---|---|---|
+| [carru-anuncios-demo](https://github.com/KaikePanetto/carru-anuncios-demo) · [abrir](https://kaikepanetto.github.io/carru-anuncios-demo/) | Demonstração do sistema de estoque, anúncios e relatórios da CARRU | JavaScript, PWA |
 | [carru](https://github.com/KaikePanetto/carru) | Site institucional da CARRU | HTML, CSS |
 | [SistemaEscolar](https://github.com/KaikePanetto/SistemaEscolar) | Sistema de gestão escolar em terminal: cadastro, consulta, notas e advertências | Java, POO |
 | [Portfolio](https://github.com/KaikePanetto/Portfolio) | Portfólio pessoal | HTML, CSS |
